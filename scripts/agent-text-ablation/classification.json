@@ -1,0 +1,80 @@
+{
+  "registration_commit": "169cfad2c858cc03e9cea7ee89e2098070b31b2b",
+  "method": "Per-section classification of standing instructions and one class per dev skill. (a) restates code, types, or another owned document. (b) a mechanism enforces the rule, so the prose is not the control. (c) irreducible judgment, kept until the pre-registered ablation says to discard it. Nested AGENTS.md files and skills were not deleted: the ablation did not run.",
+  "root_AGENTS_md": [
+    {"section": "Pre-stable APIs and released Session data", "class": "c", "action": "keep", "why": "Version, migration, and upgrade-guide judgment. Persistence gates check recorded history; they do not decide when a change is breaking."},
+    {"section": "Application launch", "class": "b", "action": "keep", "why": "verify-application-entrypoints enforces the launcher allowlist. The sentence remains because it states the product rule the gate implements and links the architecture section. Not deleted: the gate does not choose which new bin is a supported app."},
+    {"section": "Repository layout", "class": "a", "action": "slimmed", "why": "The package tree restated packages/README.md. The experimental-status sentence does not; it stayed."},
+    {"section": "Commands", "class": "a", "action": "slimmed", "why": "Script names and definitions live in package.json and scripts/run-gates.ts. Launch policy that those files do not state stayed."},
+    {"section": "Host sandbox failures", "class": "c", "action": "keep", "why": "When to escalate a sandbox failure is judgment."},
+    {"section": "Run relevant checks locally", "class": "c", "action": "keep", "why": "Selecting the smallest check is judgment. dsh-pre-push-checks is the procedure. CI membership is already code."},
+    {"section": "Secrets / .env", "class": "c", "action": "keep", "why": "Credential handling and the !!js loader exception are security and loader policy, not a single syntactic check."},
+    {"section": "Conventions", "class": "c", "action": "keep", "why": "Most bullets are design judgment. Bullets that were only a pointer at an existing or new gate were removed; see removed_root_prose."},
+    {"section": "Defensive patterns", "class": "c", "action": "keep", "why": "It says when to open the review rules. The rules themselves live in docs/defensive-patterns."},
+    {"section": "Type safety and documentation", "class": "c", "action": "keep", "why": "verify-export-jsdoc and verify-concrete-terms cover slices. What counts as a contract, and where prose is required, is judgment owned by dsh-prose-standard."},
+    {"section": "Editing these instructions", "class": "c", "action": "slimmed", "why": "The CLAUDE.md symlink sentence moved to verify-instruction-symlinks. Budget and condensation guidance stayed."},
+    {"section": "Vendoring policy", "class": "c", "action": "keep", "why": "How to re-apply local vendor modifications is a procedure. vendor/README.md owns the sync steps."}
+  ],
+  "removed_root_prose": [
+    {"text": "Package-group tree", "class": "a", "replacement": "packages/README.md"},
+    {"text": "Command catalog", "class": "a", "replacement": "package.json and scripts/run-gates.ts"},
+    {"text": "No new assertions to unknown", "class": "b", "replacement": "scripts/verify-no-unknown-casts.ts"},
+    {"text": "Ban the ambiguous origin label", "class": "b", "replacement": "scripts/verify-concrete-terms.ts"},
+    {"text": "An empty catch names the error and keeps its try to one statement", "class": "b", "replacement": "scripts/verify-empty-catch.ts"},
+    {"text": "CLAUDE.md symlinks AGENTS.md", "class": "b", "replacement": "scripts/verify-instruction-symlinks.ts"}
+  ],
+  "kept_despite_a_gate": [
+    {"text": "Files end with exactly one trailing newline", "why": "Pre-commit checks staged diffs. A repository-wide check is false on intentional fixture outputs that have no trailing newline, so a new gate would need an allowlist and would not reliably replace the rule."},
+    {"text": "Client UI copy is locale-owned", "why": "verify-client-ui-i18n enforces ownership. Sentence case is still editorial judgment in dsh-prose-standard."},
+    {"text": "Workspace dependency ranges and ESM", "why": "Package gates enforce slices of the bullet. The same bullet also states import, subprocess, and cordis.yml rules, so deleting it would drop judgment."}
+  ],
+  "skills": [
+    {"path": ".agents/skills/agent-experience/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/cordis-styling-nitpicking/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-archive-agent-notes/SKILL.md", "class": "c", "action": "keep_pending_ablation", "note": "verify-agent-note-* enforces format. What to archive is judgment."},
+    {"path": ".agents/skills/dsh-ci-test-reliability/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-client-ui-ux/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-code-review/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-create-upgrade-guide/SKILL.md", "class": "c", "action": "keep_pending_ablation", "note": "verify-upgrade-guides checks guide shape, not when a change needs one."},
+    {"path": ".agents/skills/dsh-doc/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-error-handling/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-find-simplifications/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-merging-stacked-prs/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-official-plugin-artwork/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-pr-description/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-pre-push-checks/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-prose-standard/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-responsive-ui/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-session-projection/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-speed-up-perf/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/dsh-translate-docs/SKILL.md", "class": "c", "action": "keep_pending_ablation", "note": "User-invoked. verify-translation-pairing checks structure, not translation quality."},
+    {"path": ".agents/skills/dsh-trim-cot-leakage/SKILL.md", "class": "c", "action": "keep_pending_ablation"},
+    {"path": ".agents/skills/record-browser-gif/SKILL.md", "class": "c", "action": "keep_pending_ablation"}
+  ],
+  "nested_AGENTS_md": [
+    {"path": "docs/AGENTS.md", "class": "c", "coding_agent": "on-demand", "note": "Documentation standard. Several sections name gates that already enforce them; the placement and voice rules are judgment."},
+    {"path": "packages/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "packages/client/AGENTS.md", "class": "c", "coding_agent": "on-demand", "note": "Largest nested instruction file. Dependency and module-graph sections restate verify-package-dependencies and verify-client-packages; slot, layering, and UX sections are judgment. Not deleted pending ablation."},
+    {"path": "packages/experimental/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "packages/web/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "packages/schedule/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "scripts/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "website/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "benchmarks/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "snapshots/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "native/system/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": ".github/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": "vendor/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": ".agents/notes/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": ".agents/notes/implemented/AGENTS.md", "class": "c", "coding_agent": "on-demand"},
+    {"path": ".agents/notes/archived/AGENTS.md", "class": "c", "coding_agent": "on-demand", "note": "States the freeze. The archive bytes are not injected."}
+  ],
+  "not_coding_agent_context": [
+    {"path": "packages/skill/skill-office/assets/**/SKILL.md", "context": "product"},
+    {"path": "packages/sandbox/sandbox-windows-acl/assets/diagnose-windows-sandbox-acl/SKILL.md", "context": "product"},
+    {"path": "packages/preset/agent-preset/skills/**/SKILL.md", "context": "product"},
+    {"path": "snapshots/**/AGENTS.md and SKILL.md", "context": "test-fixture"},
+    {"path": "packages/experimental/webworker-runtime/tests/fixtures/**/SKILL.md", "context": "test-fixture"},
+    {"path": "apps/cli/tests/profiles/AGENTS.md", "context": "test-fixture"}
+  ]
+}

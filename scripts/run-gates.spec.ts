@@ -371,7 +371,7 @@ describe('gate graph validation', () => {
       'rescope-vendor', 'publint', 'constraints', 'default-product-isolation', 'product-use', 'official-bundle-catalog', 'provider-data', 'package-dependencies', 'application-entrypoints',
       'dsh-package-licenses', 'node-next-types',
       'optional-dependency-imports', 'client-packages', 'installer-locales', 'locale-metadata', 'client-ui-i18n', 'client-route-resolution', 'no-bare-dispatcher',
-      'plugin-record-callers', 'no-unknown-casts', 'no-top-level-await',
+      'plugin-record-callers', 'no-unknown-casts', 'empty-catch', 'instruction-symlinks', 'no-top-level-await',
       'cordis-config', 'runtime-closure',
     ])
   })
@@ -424,6 +424,17 @@ describe('gate graph validation', () => {
       const ids = withPnpmEntrypoint(() => gatesForMode(mode).map(subject => subject.id))
 
       expect(ids).toContain('dsh-package-licenses')
+    },
+  )
+
+  it.each(['ci-primary', 'ci-static', 'check-all', 'hygiene'] as const)(
+    'rejects new empty catches and divergent instruction symlinks in %s',
+    (mode) => {
+      const gates = withPnpmEntrypoint(() => gatesForMode(mode))
+      expect(gates.find(subject => subject.id === 'empty-catch')?.args).toContain('verify-empty-catch')
+      expect(gates.find(subject => subject.id === 'instruction-symlinks')?.args).toContain('verify-instruction-symlinks')
+      expect(gates.find(subject => subject.id === 'empty-catch')?.allowFailure).not.toBe(true)
+      expect(gates.find(subject => subject.id === 'instruction-symlinks')?.allowFailure).not.toBe(true)
     },
   )
 

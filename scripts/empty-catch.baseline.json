@@ -1,0 +1,345 @@
+{
+  "apps/cli/tests/built-bin.e2e.ts": {
+    "6eabef908d242b428db77df416c9882d1c24e3fff2de98bd7a536acda16ab45c": 1
+  },
+  "apps/desktop/scripts/desktop-publish.ts": {
+    "bf7e22b3573a91209b73cc6a1d6b2ae062ef4add51da3bd6d950ca7ef9746147": 1
+  },
+  "apps/desktop/src/client/WelcomePage.tsx": {
+    "01fdddf14ff6bc2c3b70f612f55928131ae5b919e7b2a597bbc0d0e591df1b8d": 1,
+    "6da76d41c28166bc76cbc756b2478f57d9b5938faa57aadc49cbec8391405e5a": 1
+  },
+  "apps/desktop/src/preload-platform-account.ts": {
+    "b253183e9884c2472e2a5d4b622af5d9a09d17319b2998d7e5b694881c9f6914": 1,
+    "cc638efd1061f741b00cf9812cb343fa7194ff132668217308cf4b0af0824bb6": 1
+  },
+  "apps/web/tests/chat-scroll-contract.e2e.ts": {
+    "1470db7519aa220c07355941eafc11d7ed120ca167c24fa0b6a47ef1d166f2fe": 1
+  },
+  "apps/web/tests/support.ts": {
+    "da469e8fc2dfac3e4d747736bd820068d46a192a4adf9c337a97899e1688bb65": 1
+  },
+  "packages/api/gateway/src/client/remote-stream.ts": {
+    "d4b2f7cc7812ee8f0ef2448ba1df3be64aa947e5851d6a5c7d59987116594b7d": 1
+  },
+  "packages/api/gateway/tests/gateway-stream.host.spec.ts": {
+    "3760274b976c2f37aec048c8a697a7dab9aa172f739b97a34ef4c98f07def934": 1
+  },
+  "packages/api/workspace-files/src/client/change-feed.ts": {
+    "82b941a4291e4c03124b1023ada2d2ee0510b8b5758c56894d07017389268d2f": 1
+  },
+  "packages/boot/app-boot/src/index.ts": {
+    "2b35c43100e36073b57c0a69979e7409c0fcf30656af167ad54dcb2ddef1d8da": 1
+  },
+  "packages/boot/plugin-manager/src/registry.ts": {
+    "ac352f2dee195bb1b1231f7e9d6c20e8ece084d5b27336551862f3f764f54fea": 1
+  },
+  "packages/boot/plugin-manager/tests/operations-process.spec.ts": {
+    "d6868bece3e15db3b6f4a7b201a683760fa5368b9db9602cb7636c02582bed98": 1,
+    "f2525787a179c938c6e58107603aacdb27a59e70cdeca69f8447b24b4cae084c": 1
+  },
+  "packages/boot/plugin-market/src/repository-cache.ts": {
+    "2077518562eac3acc3627b5fe0dd3815a2ebc0360a3bb59e490f87033d8c3b5f": 1
+  },
+  "packages/client/modules/src/index.ts": {
+    "1c578553bbea8bb797aca843d8833e683fbe75fc42589b4c8a8cd8541002bf24": 1,
+    "cff0bde20bb547539bdbc4d86b34d719055c6b926f6c8630cffb4af5cca76610": 1,
+    "e3da55f5373927fc7a284e978ef8cd5f8631bb41217ee64fcaec47499f6ac3d4": 1
+  },
+  "packages/client/store/src/index.ts": {
+    "a6bed3d00a4214f68e711dad24d75a8ed66e0d518bb1c6aae2a65200682eda38": 1
+  },
+  "packages/client/ui-open-in-app/src/client/controller.ts": {
+    "3aaeb9b71651947a44d6a0ab44671e0fb29fba42748b067aeecd0e37d30289a8": 1,
+    "f20c4416299f655924d469e1cce152176b5e319becfb738b536c71b81bfa4657": 1
+  },
+  "packages/client/ui-open-in-app/src/client/open-path.ts": {
+    "1782fd9195bcb2c90b523fd222ffd8a3f77ad9be4294cbc23428812c1004d4ad": 1,
+    "3ad9ff329a48cbdde825d776e02d5e0ee318bdff1514721e2d3039755349e505": 1,
+    "7f5ba7fbad0708da6e24e058c000b36ef42c2acf923ff8a2fe3da49a351d730f": 1
+  },
+  "packages/client/ui-schedule/src/client/recent-time-zones.ts": {
+    "e2587a03d82c9b3e69e7a2b57b0675c92aa84f0de9fd208e1b71bbb228b7280b": 1
+  },
+  "packages/client/ui-sidebar-browser/src/client/browser/url.ts": {
+    "c216a92112c1ceac94b6b91fb66c008d54e5b325450034356c2a5cc6506f5aaa": 1
+  },
+  "packages/client/ui-sidebar-right/src/client/tab-inventory.ts": {
+    "ea4f4149ab7e912cf7dd0c69ed65586b8f055fa9ca4aeaef2991fe067d26d15f": 1
+  },
+  "packages/client/ui-skill/src/client/SkillRow.tsx": {
+    "e0c447fb2368e6a0c39c31a420caf329626af4f4d28689e4624735ee996ba63b": 1,
+    "e6c5875f0f22b08c3631fb5e8352d1d6fa6a9cfbc0f47b447a862ba5d2ad12c1": 1
+  },
+  "packages/context/file-reference-local/tests/search.spec.ts": {
+    "5580f4b5850126db97cfa7772d3f68d80639ac12d40e28745d8e1201628b5cb7": 1
+  },
+  "packages/credentials/deepseek-account-platform/src/index.ts": {
+    "9408eb1bc021cc3caf5390e7becdb109bb4022b68c125199ea912798eb5fdcc1": 1
+  },
+  "packages/credentials/deepseek-account-platform/src/logout.ts": {
+    "244ea9fd9769b8711269a16b2bb9f84dc9524ec8b005ec08056556ba0651a8d0": 1,
+    "c9258626b72d8b1de61f9b39e8f766824755cb293cc88e87b67fea3b853d517c": 1
+  },
+  "packages/experimental/client-ui-forge/src/panel.ts": {
+    "607121059d51c6d01ad60c28e1adb3ee23351ce5ac8b071cbfbb11330873faff": 1
+  },
+  "packages/experimental/inspector/src/client/bridge/transport.ts": {
+    "abb91d245c15dfcfec7a8912f48ef48a07c2b7824c9758ba0a5e4f3f81d0eb5e": 1
+  },
+  "packages/experimental/inspector/src/client/cdp/console.ts": {
+    "381d19d46ddba82758614489506c81da22334eb1adb4b54578a348e2e9a5c173": 1,
+    "4c19f05bf680dbf2c2eb0bb05f30ce78ebf0cf674596ee462c3f74df8df6bb09": 1,
+    "b0d89725bbbfd22028f49dc300aac09db90f50cea638b91770ceba4cb6ab38d1": 1,
+    "bc737dd5f0739a39bd568a139d4cadb59ccf44cc00823b2dc5dcec4683c2bdd7": 1
+  },
+  "packages/experimental/inspector/src/client/inspection/realm.ts": {
+    "1dc64e2caf555280acc08d4da061f0264d5c83582f4d084de0b7410c45861c70": 1,
+    "56f41236abe4fdc14b962732aaf258a7b2ada08af5d1a894531c47ced73b175f": 1,
+    "58b8e3cfc3f50051b40c8eb170019a9cf52b9b7a26060507ace6093dfc76e875": 1,
+    "fd45fddf5fa09d42f81678c7f0d98ceafb12ab38c15c350715d48638d31671b3": 1
+  },
+  "packages/experimental/inspector/src/worker/bridge/hub.ts": {
+    "0cba43d2734e64f580952a4f540b0296a5b1f8da2070cb485177d82af168dfb0": 1,
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1
+  },
+  "packages/experimental/inspector/src/worker/bridge/runtime-rpc.ts": {
+    "2d7aab36f8b12f48f4908694695602e7c6ae54cd6ae83b61faae0345c7c6c4bb": 1,
+    "80ecce9a5eac5dc98f75b3c65c9b37d495b6f729ccef18fe3005aaf9c855d3f2": 1,
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1,
+    "e7f8cb9ffa362cb5466075f8f226ef8345502134dbf8c939ca5a45705cbc3321": 1
+  },
+  "packages/experimental/inspector/src/worker/bridge/session.ts": {
+    "fc500c81c1959e5d86b0a70ebb32fe70ffd399399580288b1e0475565497d985": 1
+  },
+  "packages/experimental/inspector/src/worker/cdp/domains/dom/model.ts": {
+    "74dca8759665a5f1e7614cb325e1b7ddf93eb5695f30b549964c27d64f96ae55": 1
+  },
+  "packages/experimental/inspector/src/worker/cdp/realm-sessions.ts": {
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1
+  },
+  "packages/experimental/inspector/src/worker/inspection/cordis-store.ts": {
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1
+  },
+  "packages/experimental/inspector/src/worker/inspection/network-store.ts": {
+    "302b5ff8f7bc42f3e085516ea4fcb2d0060089df908a8f9e85f3e4643cb6c142": 1,
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1
+  },
+  "packages/experimental/inspector/src/worker/inspection/query-router.ts": {
+    "02f08aaf9a18e87ce81f2e7a63a9743a6329461d1020dd431202cb2d6e17a82c": 1
+  },
+  "packages/experimental/inspector/src/worker/inspection/realm-store.ts": {
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1
+  },
+  "packages/experimental/inspector/src/worker/realms/host/bridge.ts": {
+    "1067e2ca50b81571340a5ed2ff76eea6c2cd7259746fe82ada49fc88eb7fc921": 1,
+    "221dca8c04954f5cba66cc0684091c9e2280b70004a611841563388a835ac17c": 1,
+    "a21a370578e1b0a730e4ff9d878258feaeb113282c0f796da17f1958ee2bb388": 1
+  },
+  "packages/experimental/inspector/src/worker/realms/host/sources.ts": {
+    "fb872d42088d07aaa426fb5238812240c2e74169321e6fd72e84c1b2ac9043cc": 1
+  },
+  "packages/experimental/liveshare/src/client/owner-login.ts": {
+    "0d7f1cc118fd6d7707c99d11c6fc680547323284a6517bad50c4d14892f0cbea": 1,
+    "7f95f562ebc52908037018df625da448b82a73e4f68fe78762d61729bbef6f9a": 1,
+    "9542f0e0497486c65262feef8e974703892df9ea85f60eae7b7fad0da098286d": 1
+  },
+  "packages/experimental/liveshare/src/client/share-relay-address.ts": {
+    "6b18fef06f6577721710c6e2b1f31484da996e8c1a88c65a85dffe50cb84d412": 1,
+    "f1f34c9631189c7af1eba7fc215258d4a84993eaa9d17e787a565aa653f5807f": 1
+  },
+  "packages/experimental/liveshare/src/client/ShareEditPanel.tsx": {
+    "892f7e69ce425a0ad24665b9092eabb6dee0f9ccf4a2886d7ef63e840048794f": 1,
+    "a4f0d1302d4facbfb8b06dc5d76d256ce6240a1c5134f3e2a2cbf35226f34170": 1,
+    "cb3fe34036db550e8c3bb29ec75a18aa0dc5d8c8b6073f362bae35795dc9f098": 1,
+    "e8e7ad4d5e09f80cbfd26a66797e3e309c3f6aa65284a774703c14c76afa04e9": 1
+  },
+  "packages/experimental/liveshare/src/host/tunnel-supervision.ts": {
+    "fadf3b274ad2137245bc3b4f73ae6efb8ff36a99248570de27ac0b38b3ba19c1": 1
+  },
+  "packages/experimental/liveshare/src/host/viewer-dispatch.ts": {
+    "1e218c54ac4d62c49b0034be4aaab5c4f63a6bac01971211650ccaff4d76eac9": 1,
+    "4c0625010656884c634da42f771e8c3bf3caef47e62711eaadbed6ff8ab4578c": 1
+  },
+  "packages/experimental/liveshare/tests/fixtures/base-llm.mjs": {
+    "002fbf7a50180d5e511f2f312571f5d4f736bb2bbd894d6d463509537eb6d27f": 1,
+    "6adf287bfa2b6a9c9ff843be6a6137823061750a93ddcd1d79ed67d6562cf0b5": 1
+  },
+  "packages/experimental/ptc-runtime-python/src/index.ts": {
+    "39f074955cf9e7a1e505fc842e6b064c211293d16d8c1a41b5fecdcb71648908": 1,
+    "511c45044dfb62af2e654d3d66a378eabdc772e32481f39fe5bb70c33987097c": 1,
+    "a640021985ea8a98cd422af02d2461d0275944d57ba61bac51b6227c2ecc2288": 1
+  },
+  "packages/experimental/webhook-github/src/handler.ts": {
+    "c60144a9e1e5aa9d35fdcfd0a94f9b6d6148510df0c9ec14a5cd962839e2f68b": 1
+  },
+  "packages/experimental/webworker-runtime/src/client/client.ts": {
+    "627675152af8ff5fee0641c1bfcaef2a76ef17bb36b6786cd6c621b6ca0b06ec": 1
+  },
+  "packages/experimental/webworker-runtime/src/transport/tunnel.ts": {
+    "41d3804dcc70df8fa7b83ae9fb68ea0f1074762093696436ee0eaa3e2d5f1124": 1
+  },
+  "packages/experimental/webworker-runtime/tests/compile/transform-corpus-check.ts": {
+    "4670c56e08b724f45a5cc5790c2f474b7f463fe3dd83eed46f5efb5bf26c3fa6": 1
+  },
+  "packages/experimental/webworker-runtime/tests/polyfill/als-shim.spec.ts": {
+    "87d8574ffce9c8da7ed04f7433d05293613d9ec178a1a9aab74e3e97ca8446e7": 1
+  },
+  "packages/host/directory-picker-browse/tests/service.spec.ts": {
+    "ff41d7bc34e0a0bbb35f35e8aaeee082e80eddab8c629d44d229515243ec65f1": 1
+  },
+  "packages/host/open-in-app/src/icons.ts": {
+    "5829aabd7664ba8f8a70835fa36a7df9196857834372b8373e2e763adad9bfbc": 1,
+    "eead295eecdd879ae5a3d3ed68ea2c423124608cbb6c206fb19e92e4d8d64230": 1
+  },
+  "packages/host/open-in-app/src/resolver.ts": {
+    "835c2b30723b9d84ff1f7511caf6fd363bf4d7af2028e072deb7cc02245ef936": 1
+  },
+  "packages/identity/anonymous-user-id/src/index.ts": {
+    "687cc7185fbdfd66ef0f92f72bcdae906556718417d4b15533f411a43eb4838f": 1
+  },
+  "packages/llm/llm-deepseek/src/file-store.ts": {
+    "890f8bd0d7766f8e6a640448693d92c07f7f01966676f86099e97ba3d9df7f9d": 1
+  },
+  "packages/llm/llm-deepseek/src/files-api.ts": {
+    "61ffe3dc7bc64084a97312442d887f744cbd77568b6783f5fe1d6ce59547f59d": 1
+  },
+  "packages/llm/llm-pi-ai/src/replay.ts": {
+    "672c166420b51555e392b3e830a9bea5a4093c1336458e376a481ee541d9e6dd": 1,
+    "ee8f1db4f6f542152b71b9271a46029a2d66784e6896b8017bbf6fb840bce402": 1
+  },
+  "packages/llm/llm/src/adapter-failure.ts": {
+    "cb2d1af8df4b2e0a02dd727d0db091e99ea14af497e3064019feb66e6b3765d4": 1
+  },
+  "packages/lsp/lsp-stdio/src/instance.ts": {
+    "9e749d38be0083ffd2a6342db885a68b2681ecfdbb0a8b362b50fd1b75338ac4": 1
+  },
+  "packages/session-query/session-query-sqlite/src/index.ts": {
+    "20e5aa767d6c044bc724327f86c3ac0777d6b249cb9d3c65c4e8cd80a9589a43": 1,
+    "d3789770e03d0897db2ab5a71517a1e05e55b7dcd2a11c3d266dfa762a523f3b": 1
+  },
+  "packages/session-query/session-query/src/cold-read.ts": {
+    "a984d265693dc6a5b3c9ef7b6d12fb6c4ef7e166954f98bb44ebed93fca92f88": 1
+  },
+  "packages/session/session-persistence-jsonl/src/generation.ts": {
+    "3affb2c0f04e9643a762c2707fb072226ce44f762ea2379aa293eec815deff21": 1
+  },
+  "packages/session/session-persistence-jsonl/src/index.ts": {
+    "6712d00aec381818a13d3a42bec4f09ba9e542aeed7f31b5aad8fc6a2c18eed1": 1
+  },
+  "packages/session/session-persistence-jsonl/tests/zstd.spec.ts": {
+    "28dbb67847eeed5f2b5ca49842710761c3da80ed5179cde1d7fea4848e7235d1": 1,
+    "c8a4a0df984f34e004342824128b6422f313247e0d980e7a40b282c9538b0c29": 1
+  },
+  "packages/shell/bash-local/src/index.ts": {
+    "8b93fd4e9d551a046e261df074eb7339f576a58d72dd9299498862843372961d": 1
+  },
+  "packages/shell/pwsh-local/src/index.ts": {
+    "8b93fd4e9d551a046e261df074eb7339f576a58d72dd9299498862843372961d": 1
+  },
+  "packages/skill/skill-filesystem/src/index.ts": {
+    "f7ada3c24f79bc87df49d522634cb620dccf64e78a271e5fb6e98cb3420f1ba2": 1
+  },
+  "packages/skill/skill/src/index.ts": {
+    "3c2e193ef66713d0b383f3ba4e90242db4029d85e33248f8be25ba7cb0175ccf": 1
+  },
+  "packages/spill/spill-local/src/cleanup.ts": {
+    "f5beb88130d26e57270dfac906eb499e5ce0e4cff252ff2fa2b6d8fb1f197011": 1
+  },
+  "packages/subagent/subagent-acp/src/run.ts": {
+    "2797946be5de41f17d02e28f9f3ef5ace8066c6901f0c358cbad9626c8d7fabe": 1
+  },
+  "packages/subagent/subagent-claude-code/src/run.ts": {
+    "5aec131bf0dd0c09055ea5003d2416d466216957974caf289b1391a9d363b41a": 1
+  },
+  "packages/subagent/subagent-codex/src/run.ts": {
+    "0b67513a6e351c6d5b235274546037e9dcbeb8edd3c0e337806e4626222b693c": 1,
+    "2d19fdd0fe4013447cc3bf40973fe7371bc39b344ee5996f4c50576c5130a172": 1,
+    "64f7f6532cc64d25cbf8f5477fbcb239def2c1f49576a95db9318a8357bba164": 1,
+    "9eb6c58e98ace2580728707e07f9d7736a2f9b46d671201d2a97bec630a39efd": 1
+  },
+  "packages/subagent/subagent-dsh-sdk/src/index.ts": {
+    "9bc0d645e04f52b64cf881cb6c586317f1ca6b7da60f5a11f4ad5fcd4cd0bee3": 1
+  },
+  "packages/subagent/subagent-dsh-sdk/src/run.ts": {
+    "2797946be5de41f17d02e28f9f3ef5ace8066c6901f0c358cbad9626c8d7fabe": 1
+  },
+  "packages/subagent/subagent/src/out-of-process.ts": {
+    "78065dda0150577af1d2e3718c3fac212c5473572040129843a93e55989729cb": 1
+  },
+  "packages/subprocess/subprocess-local/src/index.ts": {
+    "333bfdce0ccd79b493806e86c498299797352a563c48e51ec8b68149e04435e9": 1,
+    "4c34f86873e00456ae4c0111e19018050d0bed14ef1bbac24b294bd2a3a4a3a2": 1
+  },
+  "packages/subprocess/subprocess-local/src/linux-scope.ts": {
+    "337a226f62bac0ea51b42930150f7e40df52055e4637c8751aabb9658969bcde": 1,
+    "5c9b42c7f93e69268c790dd816f0e1f0d6f778c7ad2047cf19b4b41244e732a6": 1,
+    "8a7d7bb3f0bb32c9173d60bcae2727fff8d2b5365542b10507e5fc1dbafa8f34": 1,
+    "d31b7ee26a3dc779807381fa9f993be0fbf381c7e9c0c3d2005e6bfb2b8af566": 1,
+    "e1ebe409d13d825e088ec0e2ca7c6a2d400927fec454678dffa88bb328e5e2a6": 1
+  },
+  "packages/subprocess/subprocess-local/src/output.ts": {
+    "a2f64f25275184c82d7a6f118b677b401bc1a08811e3a549ebc678acb15a6ee4": 1,
+    "dff47229d35a275529dafc11c468f5b9a5ce455beb3041134428efcdce8dbe04": 1
+  },
+  "packages/subprocess/subprocess-local/src/runner-protocol.ts": {
+    "05d85f75a3ea3989cf6f273d18c23d177e81f6ee21adfb8f36bbb092e602cf79": 1,
+    "372cda1803d32040a3d244b0d93fb0f15ff0be207872195015445b164dfe2d6a": 1
+  },
+  "packages/subprocess/subprocess-local/src/spawn-runner.ts": {
+    "0bd934f4c920001c30a5495bf57e9754f8bc1292de4bbb63dae7e355c54cb98a": 1,
+    "13786d1b31babef0413025446e2314ee5249912ef5d049921a232945694a14b2": 1,
+    "143a73f8a5352e960fe54cad19dfb89999f6b28b542d05e5be571fd6248d3bc2": 1,
+    "ab9d1c51de5d1a299d5b9bc56a54398d891676c18683ef30219dc1b5fd13074a": 1,
+    "bf1821707f2e33d996decd4ad83eabeef4780bab014458ce148d464db663a770": 1,
+    "c97c6b6e1c1f10bcdd024b26e25b7d647624010787578ee78e285ccfe00d9303": 1,
+    "ea5da32aa5ebe33b71f03453208eed48da374b7792bed6510f509157d87a860b": 1,
+    "fe1c66886212e0313f7979ba37237cdca8c2401716bbca7c8b7969f1a38ea968": 1
+  },
+  "packages/subprocess/subprocess-local/src/spawn.ts": {
+    "3750c2d1ad2e81f200d4132f38bec2d1493d64da27940c560e99c2b68441bf5d": 1,
+    "795d1fbd2643f7c26104f4425d80958b9f244e80467d72e4c135000c9d7001b4": 1,
+    "de945931aa93f0a565290acea198d433dff02e457ed7265403560af24f9171e8": 1
+  },
+  "packages/subprocess/subprocess-local/src/windows-job.ts": {
+    "e4474c1bfd593754f112454566c35513e1074c1b22480727c5fb1d2c4a369f69": 1
+  },
+  "packages/subprocess/subprocess-local/tests/native-containment.spec.ts": {
+    "443aa389d3987a1998e89544c2676e995d3774136469c6c6425be69f97feb90f": 2,
+    "4630a9622bf0b7307af41754dcb630bbdbf5a46fcaa6ca9252f85ed3270a34bd": 1,
+    "fafa78ec7e57140d9eb13f0490d6edb96658b7d898f6831c968f8de3191264fa": 1
+  },
+  "packages/subprocess/subprocess-local/tests/native-windows.spec.ts": {
+    "4630a9622bf0b7307af41754dcb630bbdbf5a46fcaa6ca9252f85ed3270a34bd": 1,
+    "fafa78ec7e57140d9eb13f0490d6edb96658b7d898f6831c968f8de3191264fa": 1
+  },
+  "packages/subprocess/subprocess-local/tests/spawn.spec.ts": {
+    "2ba817151bbc9a8c2fd8255a1eb115e5adc28b361894d89405846e963defeac7": 2,
+    "4630a9622bf0b7307af41754dcb630bbdbf5a46fcaa6ca9252f85ed3270a34bd": 1,
+    "f2525787a179c938c6e58107603aacdb27a59e70cdeca69f8447b24b4cae084c": 3,
+    "fafa78ec7e57140d9eb13f0490d6edb96658b7d898f6831c968f8de3191264fa": 1
+  },
+  "packages/test-support/client-runtime/src/assembly/test-client.ts": {
+    "0a3d3d32d9c324b7a90ea3b613633ace8981f3be09a72553e016246712efd2a3": 1
+  },
+  "scripts/gen-session-format-catalog.ts": {
+    "a1cf10a5bbb1240c710e920c7613b738e364245248c1e2947b1cfb715ebf100f": 1
+  },
+  "scripts/run-gates.ts": {
+    "0d338e3bc1d450827926054795d7853578286600958b63027fc48d5b3845c675": 1,
+    "a0c6d7dac7e9f07823c3c205e89badb2dfbcf0b3f22a3032d2bafa7df278b50c": 1,
+    "b2c324df5b2f65f0905a20b5f30c9821baf7045d4e2c115db4e9fb0dbde1689d": 1,
+    "f13e0b92d7be4f1cf6085e6ce295a0d781b00a606fa1f5e405283c3d28429d5c": 1,
+    "f73542d2615e2a175a2ceef87ea9500fe4a76d8e0e221fce6d0130d224efcf44": 1
+  },
+  "scripts/slot-walk.ts": {
+    "549a8dd42badebf61e99a044e7b023a658a3abb7c60e78f2fbc228f9e6e48aa9": 1,
+    "be4fc532ac7159788f3867ce8fb8721301f5d2e4ed4b3e3e474c0fdfab24fff2": 1
+  },
+  "vitest.e2e.config.ts": {
+    "4a23153ab09e380ecb64ada1db22a0d2f43b1865012cc7c281e1fa9e2df32438": 1
+  },
+  "vitest.web.config.ts": {
+    "4a23153ab09e380ecb64ada1db22a0d2f43b1865012cc7c281e1fa9e2df32438": 1
+  }
+}
